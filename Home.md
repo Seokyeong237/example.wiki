@@ -29,4 +29,14 @@ Twitter 서버 API 명세서
     }
 
 ### 📌 Model
+User.ts
+<details>
+<summary>User 모델</summary>
+<div markdown="1">       
 
+|필드|type|비고|required|
+|------|---|---|---|
+|_id|ObjectId|유저 고유 아이디||
+
+</div>
+</details>
