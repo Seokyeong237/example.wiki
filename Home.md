@@ -22,6 +22,13 @@ Twitter 서버 API 명세서
 
         "message": "Token is not valid"
     }
+> x-auth-token 없이 요청 시
+
+    {
+        "status": 401,
+        "success": false,
+        "message": "No token, authorization denied"
+    }
 the end
 
 
