@@ -15,7 +15,9 @@ Twitter 서버 API 명세서
 ### 📌 공통 JWT error Response-Body
 > 요청 시 User JWT token 만료
     {"status": 401,
+
     "success": false,
+
     "message": "Token is not valid"}
 the end
 
