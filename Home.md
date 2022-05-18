@@ -7,10 +7,11 @@ Twitter 서버 API 명세서
 |테스트1|테스트2|테스트3|
 |테스트1|테스트2|테스트3|
 
-### 공통 Request-Header
+### 📌 공통 Request-Header
 |Name|Type|비고
 |------|---|---|
 |테스트1|테스트2|테스트3|
 
-### 공통 JWT error Response-Body
+### 📌 공통 JWT error Response-Body
+> 요청 시 User JWT token 만료
 
