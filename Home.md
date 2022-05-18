@@ -40,3 +40,51 @@ User.ts
 
 </div>
 </details>
+
+Group.ts
+<details>
+<summary>Group 모델</summary>
+<div markdown="1">       
+
+|필드|type|비고|required|
+|------|---|---|---|
+|_id|ObjectId|그룹 고유 아이디||
+
+</div>
+</details>
+
+Schedule.ts
+<details>
+<summary>Schedule 모델</summary>
+<div markdown="1">       
+
+|필드|type|비고|required|
+|------|---|---|---|
+|_id|ObjectId|그룹 전체 일정 고유 id||
+
+</div>
+</details>
+
+Board.ts
+<details>
+<summary>Board 모델</summary>
+<div markdown="1">       
+
+|필드|type|비고|required|
+|------|---|---|---|
+|_id|ObjectId|그룹 보드 고유 id||
+
+</div>
+</details>
+
+Tendency.ts
+<details>
+<summary>Tendency 모델</summary>
+<div markdown="1">       
+
+|필드|type|비고|required|
+|------|---|---|---|
+|_id|ObjectId|그룹 성향 결과 고유 id||
+
+</div>
+</details>
